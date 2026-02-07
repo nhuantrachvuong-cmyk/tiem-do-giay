@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nhân Vật • 紙魂館</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Ma+Shan+Zheng&family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="page-characters">
+    <!-- Custom Cursor -->
+    <div class="cursor-butterfly"></div>
+    
+    <!-- Click Effect Container -->
+    <div class="click-effects"></div>
+    
+    <!-- Floating Elements Background -->
+    <div class="floating-elements">
+        <div class="lantern lantern-1"></div>
+        <div class="lantern lantern-2"></div>
+        <div class="talisman talisman-1"></div>
+        <div class="talisman talisman-2"></div>
+        <div class="mist mist-1"></div>
+        <div class="mist mist-2"></div>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 100 100" class="paper-cut-icon">
+                        <path d="M50 10 L60 30 L80 30 L65 45 L70 65 L50 50 L30 65 L35 45 L20 30 L40 30 Z" fill="currentColor"/>
+                        <circle cx="50" cy="50" r="35" fill="none" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                </div>
+                <span class="logo-text">紙魂館</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">首頁 • Trang Chủ</a></li>
+                <li><a href="blog.html">誌文 • Blog</a></li>
+                <li><a href="characters.html" class="active">人物 • Nhân Vật</a></li>
+                <li><a href="projects.html">計劃 • Dự Án</a></li>
+                <li><a href="about.html">關於 • Về Tôi</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="header-ornament left"></div>
+            <div class="header-ornament right"></div>
+            <h1 class="page-title">
+                <span class="chinese-title">人物</span>
+                <span class="subtitle">Kho Hồn Phách</span>
+            </h1>
+            <p class="page-description">Những linh hồn được tạo nên từ mực đỏ và tưởng tượng</p>
+        </div>
+    </section>
+    
+    <!-- Characters Gallery -->
+    <section class="characters-gallery">
+        <div class="container">
+            <!-- Character Card 1 -->
+            <div class="character-card" data-character="hong-diep">
+                <div class="character-frame">
+                    <div class="frame-corner tl"></div>
+                    <div class="frame-corner tr"></div>
+                    <div class="frame-corner bl"></div>
+                    <div class="frame-corner br"></div>
+                    
+                    <div class="character-image">
+                        <div class="image-overlay"></div>
+                        <img src="https://placehold.co/400x600/1a0000/8b0000?text=Hong+Diep" alt="Hồng Điệp">
+                        <div class="character-seal">紅</div>
+                    </div>
+                    
+                    <div class="character-info">
+                        <h2 class="character-name">
+                            <span class="name-chinese">紅蝶</span>
+                            <span class="name-vietnamese">Hồng Điệp</span>
+                        </h2>
+                        <div class="character-title">Người Canh Giữ Linh Hồn Giấy Mã</div>
+                        
+                        <div class="character-stats">
+                            <div class="stat">
+                                <span class="stat-label">Vai Trò</span>
+                                <span class="stat-value">Chủ Tiệm</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Thuộc Tính</span>
+                                <span class="stat-value">Âm • Hỏa</span>
+                            </div>
+                        </div>
+                        
+                        <div class="character-traits">
+                            <span class="trait">Bí Ẩn</span>
+                            <span class="trait">Lạnh Lùng</span>
+                            <span class="trait">Bảo Hộ</span>
+                        </div>
+                        
+                        <button class="expand-button">
+                            <span>Xem Chi Tiết</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="character-details">
+                    <div class="details-section">
+                        <h3 class="details-title">Tính Cách</h3>
+                        <p>Hồng Điệp là người ít nói, luôn giữ vẻ mặt lạnh lùng và không thể đoán được. Cô là người canh giữ ranh giới giữa âm và dương, bảo vệ những linh hồn lạc lối và trừng phạt kẻ xấu dám xâm phạm vào thế giới giấy mã.</p>
+                    </div>
+                    
+                    <div class="details-section">
+                        <h3 class="details-title">Tiểu Sử</h3>
+                        <p>Sinh ra từ một đám cháy trong tiệm giấy cổ, Hồng Điệp không phải là người sống hoàn toàn. Cô mang trong mình linh hồn của hàng ngàn tờ giấy mã bị thiêu rụi, trở thành thực thể canh giữ giữa hai thế giới. Cô quản lý tiệm giấy cuối cùng trên Phố Ma, nơi cả người sống và người chết đều có thể tìm đến.</p>
+                    </div>
+                    
+                    <div class="details-section">
+                        <h3 class="details-title">Năng Lực</h3>
+                        <ul class="abilities-list">
+                            <li><strong>Triệu Hồi Bướm Đỏ:</strong> Điều khiển bướm giấy dẫn đường cho linh hồn</li>
+                            <li><strong>Ấn Phong:</strong> Tạo ra các loại ấn phong bảo vệ và phong ấn</li>
+                            <li><strong>Nhìn Xuyên Âm Dương:</strong> Có thể nhìn thấy cả hai thế giới</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Character Card 2 -->
+            <div class="character-card" data-character="minh-nguyet">
+                <div class="character-frame">
+                    <div class="frame-corner tl"></div>
+                    <div class="frame-corner tr"></div>
+                    <div class="frame-corner bl"></div>
+                    <div class="frame-corner br"></div>
+                    
+                    <div class="character-image">
+                        <div class="image-overlay"></div>
+                        <img src="https://placehold.co/400x600/1a0000/8b0000?text=Minh+Nguyet" alt="Minh Nguyệt">
+                        <div class="character-seal">月</div>
+                    </div>
+                    
+                    <div class="character-info">
+                        <h2 class="character-name">
+                            <span class="name-chinese">冥月</span>
+                            <span class="name-vietnamese">Minh Nguyệt</span>
+                        </h2>
+                        <div class="character-title">Thợ Viết Bùa Huyền Học</div>
+                        
+                        <div class="character-stats">
+                            <div class="stat">
+                                <span class="stat-label">Vai Trò</span>
+                                <span class="stat-value">Pháp Sư</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Thuộc Tính</span>
+                                <span class="stat-value">Dương • Nguyệt</span>
+                            </div>
+                        </div>
+                        
+                        <div class="character-traits">
+                            <span class="trait">Uyên Bác</span>
+                            <span class="trait">Cô Độc</span>
+                            <span class="trait">Tham Vọng</span>
+                        </div>
+                        
+                        <button class="expand-button">
+                            <span>Xem Chi Tiết</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="character-details">
+                    <div class="details-section">
+                        <h3 class="details-title">Tính Cách</h3>
+                        <p>Minh Nguyệt là học giả uyên bác về huyền học và bùa chú. Anh lạnh lùng, tính toán, luôn đặt tri thức lên trên tất cả. Tham vọng của anh là khám phá bí mật cuối cùng của âm dương, dù phải trả giá bằng chính linh hồn mình.</p>
+                    </div>
+                    
+                    <div class="details-section">
+                        <h3 class="details-title">Tiểu Sử</h3>
+                        <p>Sinh ra trong gia tộc thợ viết bùa đời đời, Minh Nguyệt từ bỏ truyền thống gia đình để tự nghiên cứu ma pháp cổ đại. Anh lưu lạc đến Phố Ma, tìm kiếm những kiến thức bị cấm đoán trong các tiệm sách linh dị. Mối quan hệ của anh với Hồng Điệp vừa là đồng minh vừa là đối thủ.</p>
+                    </div>
+                    
+                    <div class="details-section">
+                        <h3 class="details-title">Năng Lực</h3>
+                        <ul class="abilities-list">
+                            <li><strong>Viết Bùa Cổ:</strong> Tạo ra bùa chú từ các văn tự huyền học</li>
+                            <li><strong>Giải Mã Ấn:</strong> Phá vỡ các loại ấn phong và kết giới</li>
+                            <li><strong>Triệu Nguyệt:</strong> Sử dụng năng lượng mặt trăng trong nghi lễ</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Character Card 3 -->
+            <div class="character-card" data-character="thanh-van">
+                <div class="character-frame">
+                    <div class="frame-corner tl"></div>
+                    <div class="frame-corner tr"></div>
+                    <div class="frame-corner bl"></div>
+                    <div class="frame-corner br"></div>
+                    
+                    <div class="character-image">
+                        <div class="image-overlay"></div>
+                        <img src="https://placehold.co/400x600/1a0000/8b0000?text=Thanh+Van" alt="Thanh Vân">
+                        <div class="character-seal">雲</div>
+                    </div>
+                    
+                    <div class="character-info">
+                        <h2 class="character-name">
+                            <span class="name-chinese">青雲</span>
+                            <span class="name-vietnamese">Thanh Vân</span>
+                        </h2>
+                        <div class="character-title">Linh Hồn Giấy Sống</div>
+                        
+                        <div class="character-stats">
+                            <div class="stat">
+                                <span class="stat-label">Vai Trò</span>
+                                <span class="stat-value">Linh Thể</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Thuộc Tính</span>
+                                <span class="stat-value">Phong • Linh</span>
+                            </div>
+                        </div>
+                        
+                        <div class="character-traits">
+                            <span class="trait">Ngây Thơ</span>
+                            <span class="trait">Tò Mò</span>
+                            <span class="trait">Trung Thành</span>
+                        </div>
+                        
+                        <button class="expand-button">
+                            <span>Xem Chi Tiết</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="character-details">
+                    <div class="details-section">
+                        <h3 class="details-title">Tính Cách</h3>
+                        <p>Thanh Vân mang tính cách vô tư và trong sáng của một đứa trẻ, dù cô đã tồn tại hàng trăm năm. Cô hiếu kỳ về thế giới người sống, luôn đặt câu hỏi và khám phá. Lòng trung thành của cô với Hồng Điệp không gì lay chuyển được.</p>
+                    </div>
+                    
+                    <div class="details-section">
+                        <h3 class="details-title">Tiểu Sử</h3>
+                        <p>Thanh Vân không phải là người, mà là linh hồn của một tờ giấy được Hồng Điệp ban cho ý thức. Cô được tạo ra từ giấy mã cổ nhất trong tiệm, mang theo ký ức mơ hồ về hàng ngàn linh hồn đã đi qua. Cô là trợ thủ đắc lực và cũng là người bạn duy nhất của Hồng Điệp.</p>
+                    </div>
+                    
+                    <div class="details-section">
+                        <h3 class="details-title">Năng Lực</h3>
+                        <ul class="abilities-list">
+                            <li><strong>Biến Hóa Giấy:</strong> Có thể biến thành bất kỳ hình dạng giấy nào</li>
+                            <li><strong>Bay Bổng:</strong> Di chuyển nhẹ nhàng như giấy trong gió</li>
+                            <li><strong>Kết Nối Linh Hồn:</strong> Cảm nhận cảm xúc của linh hồn giấy</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Character Card 4 -->
+            <div class="character-card" data-character="hac-vo">
+                <div class="character-frame">
+                    <div class="frame-corner tl"></div>
+                    <div class="frame-corner tr"></div>
+                    <div class="frame-corner bl"></div>
+                    <div class="frame-corner br"></div>
+                    
+                    <div class="character-image">
+                        <div class="image-overlay"></div>
+                        <img src="https://placehold.co/400x600/1a0000/8b0000?text=Hac+Vo" alt="Hắc Vô">
+                        <div class="character-seal">無</div>
+                    </div>
+                    
+                    <div class="character-info">
+                        <h2 class="character-name">
+                            <span class="name-chinese">黑無</span>
+                            <span class="name-vietnamese">Hắc Vô</span>
+                        </h2>
+                        <div class="character-title">Kẻ Thu Thập Hồn Ma</div>
+                        
+                        <div class="character-stats">
+                            <div class="stat">
+                                <span class="stat-label">Vai Trò</span>
+                                <span class="stat-value">Phản Diện</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Thuộc Tính</span>
+                                <span class="stat-value">Âm • Không</span>
+                            </div>
+                        </div>
+                        
+                        <div class="character-traits">
+                            <span class="trait">Tàn Nhẫn</span>
+                            <span class="trait">Tham Lam</span>
+                            <span class="trait">Quyền Lực</span>
+                        </div>
+                        
+                        <button class="expand-button">
+                            <span>Xem Chi Tiết</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="character-details">
+                    <div class="details-section">
+                        <h3 class="details-title">Tính Cách</h3>
+                        <p>Hắc Vô là thực thể tàn nhẫn nhất trên Phố Ma. Y không có cảm xúc, chỉ có tham vọng thu thập tất cả linh hồn để tăng sức mạnh. Y coi con người như vật tế, linh hồn như hàng hóa để trao đổi.</p>
+                    </div>
+                    
+                    <div class="details-section">
+                        <h3 class="details-title">Tiểu Sử</h3>
+                        <p>Trước kia Hắc Vô cũng là người canh giữ như Hồng Điệp, nhưng y đã sa ngã vào con đường tối tăm. Y tìm cách phá vỡ quy tắc âm dương để chiếm đoạt năng lượng của cả hai thế giới. Mục tiêu cuối cùng của y là trở thành thực thể tối cao, thống trị cả sống và chết.</p>
+                    </div>
+                    
+                    <div class="details-section">
+                        <h3 class="details-title">Năng Lực</h3>
+                        <ul class="abilities-list">
+                            <li><strong>Thu Hồn:</strong> Hút linh hồn vào thân thể để tăng sức mạnh</li>
+                            <li><strong>Không Gian Hư Vô:</strong> Tạo ra không gian tối tăm cô lập</li>
+                            <li><strong>Phong Ấn Linh Hồn:</strong> Giam giữ linh hồn vĩnh viễn</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-icon">
+                        <svg viewBox="0 0 100 100" class="paper-cut-icon">
+                            <path d="M50 10 L60 30 L80 30 L65 45 L70 65 L50 50 L30 65 L35 45 L20 30 L40 30 Z" fill="currentColor"/>
+                            <circle cx="50" cy="50" r="35" fill="none" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <span class="footer-title">紙魂館</span>
+                </div>
+                
+                <nav class="footer-nav">
+                    <a href="index.html">Trang Chủ</a>
+                    <a href="blog.html">Blog</a>
+                    <a href="characters.html">Nhân Vật</a>
+                    <a href="projects.html">Dự Án</a>
+                    <a href="about.html">Về Tôi</a>
+                </nav>
+                
+                <div class="footer-seal">
+                    <div class="seal-stamp">印</div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 紙魂館 • Tiệm Giấy Huyền Bí • Nơi Lưu Giữ Hồn Phách</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

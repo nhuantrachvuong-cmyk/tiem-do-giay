@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog • 紙魂館</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Ma+Shan+Zheng&family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="page-blog">
+    <!-- Custom Cursor -->
+    <div class="cursor-butterfly"></div>
+    
+    <!-- Click Effect Container -->
+    <div class="click-effects"></div>
+    
+    <!-- Floating Elements Background -->
+    <div class="floating-elements">
+        <div class="lantern lantern-1"></div>
+        <div class="lantern lantern-2"></div>
+        <div class="talisman talisman-1"></div>
+        <div class="talisman talisman-2"></div>
+        <div class="mist mist-1"></div>
+        <div class="mist mist-2"></div>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 100 100" class="paper-cut-icon">
+                        <path d="M50 10 L60 30 L80 30 L65 45 L70 65 L50 50 L30 65 L35 45 L20 30 L40 30 Z" fill="currentColor"/>
+                        <circle cx="50" cy="50" r="35" fill="none" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                </div>
+                <span class="logo-text">紙魂館</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">首頁 • Trang Chủ</a></li>
+                <li><a href="blog.html" class="active">誌文 • Blog</a></li>
+                <li><a href="characters.html">人物 • Nhân Vật</a></li>
+                <li><a href="projects.html">計劃 • Dự Án</a></li>
+                <li><a href="about.html">關於 • Về Tôi</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="header-ornament left"></div>
+            <div class="header-ornament right"></div>
+            <h1 class="page-title">
+                <span class="chinese-title">誌文</span>
+                <span class="subtitle">Thư Khố Hồn Phách</span>
+            </h1>
+            <p class="page-description">Những câu chuyện được ghi lại trên giấy vàng mã</p>
+        </div>
+    </section>
+    
+    <!-- Blog Content -->
+    <section class="blog-content">
+        <div class="container">
+            <div class="blog-grid">
+                <!-- Blog Post 1 -->
+                <article class="blog-post">
+                    <div class="post-image">
+                        <div class="image-overlay"></div>
+                        <img src="https://placehold.co/600x400/1a0000/8b0000?text=Loi+Nguyen+Giay+Do" alt="Lời Nguyền Giấy Đỏ">
+                        <div class="post-label">Truyện Ngắn</div>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-date">05.02.2026</span>
+                            <span class="post-category">Kinh Dị</span>
+                        </div>
+                        <h2 class="post-title">Lời Nguyền Giấy Đỏ</h2>
+                        <p class="post-excerpt">
+                            Trong tiệm giấy cũ nát bên góc phố, những tờ giấy đỏ thắm không chỉ là đồ cúng thường ngày. Chúng mang theo lời nguyền từ thế giới bên kia, chờ đợi ai đó đủ liều lĩnh để mở ra...
+                        </p>
+                        <div class="post-tags">
+                            <span class="tag">giấy mã</span>
+                            <span class="tag">lời nguyền</span>
+                            <span class="tag">huyền bí</span>
+                        </div>
+                        <a href="#" class="post-link">
+                            <span>Đọc Tiếp</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+                
+                <!-- Blog Post 2 -->
+                <article class="blog-post">
+                    <div class="post-image">
+                        <div class="image-overlay"></div>
+                        <img src="https://placehold.co/600x400/1a0000/8b0000?text=Tiem+Bua+Chu" alt="Tiệm Bùa Chú">
+                        <div class="post-label">Worldbuilding</div>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-date">28.01.2026</span>
+                            <span class="post-category">Lore</span>
+                        </div>
+                        <h2 class="post-title">Tiệm Bùa Chú Trên Phố Ma</h2>
+                        <p class="post-excerpt">
+                            Phố Ma - nơi ranh giới giữa âm dương mỏng manh nhất. Những tiệm bùa chú ở đây không chỉ phục vụ người sống, mà còn là nơi giao thương của cả hai thế giới...
+                        </p>
+                        <div class="post-tags">
+                            <span class="tag">worldbuilding</span>
+                            <span class="tag">âm dương</span>
+                            <span class="tag">phố ma</span>
+                        </div>
+                        <a href="#" class="post-link">
+                            <span>Đọc Tiếp</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+                
+                <!-- Blog Post 3 -->
+                <article class="blog-post">
+                    <div class="post-image">
+                        <div class="image-overlay"></div>
+                        <img src="https://placehold.co/600x400/1a0000/8b0000?text=Nghi+Le+Cau+Hon" alt="Nghi Lễ Cầu Hồn">
+                        <div class="post-label">Nghiên Cứu</div>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-date">15.01.2026</span>
+                            <span class="post-category">Huyền Học</span>
+                        </div>
+                        <h2 class="post-title">Nghi Lễ Cầu Hồn Trong Văn Hóa Giấy Mã</h2>
+                        <p class="post-excerpt">
+                            Khám phá các nghi lễ và biểu tượng trong văn hóa giấy mã Trung Hoa - từ lịch sử đến ứng dụng trong sáng tạo nghệ thuật dark fantasy...
+                        </p>
+                        <div class="post-tags">
+                            <span class="tag">nghiên cứu</span>
+                            <span class="tag">nghi lễ</span>
+                            <span class="tag">văn hóa</span>
+                        </div>
+                        <a href="#" class="post-link">
+                            <span>Đọc Tiếp</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+                
+                <!-- Blog Post 4 -->
+                <article class="blog-post">
+                    <div class="post-image">
+                        <div class="image-overlay"></div>
+                        <img src="https://placehold.co/600x400/1a0000/8b0000?text=Buom+Do" alt="Bướm Đỏ">
+                        <div class="post-label">Truyện Ngắn</div>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-date">03.01.2026</span>
+                            <span class="post-category">Huyền Bí</span>
+                        </div>
+                        <h2 class="post-title">Bướm Đỏ Trong Đêm</h2>
+                        <p class="post-excerpt">
+                            Những con bướm đỏ không bay về phía ánh sáng. Chúng tìm kiếm linh hồn đã mất - dẫn đường cho những người còn sống đến với thế giới bên kia...
+                        </p>
+                        <div class="post-tags">
+                            <span class="tag">bướm đỏ</span>
+                            <span class="tag">linh hồn</span>
+                            <span class="tag">dẫn đường</span>
+                        </div>
+                        <a href="#" class="post-link">
+                            <span>Đọc Tiếp</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+                
+                <!-- Blog Post 5 -->
+                <article class="blog-post">
+                    <div class="post-image">
+                        <div class="image-overlay"></div>
+                        <img src="https://placehold.co/600x400/1a0000/8b0000?text=Nhat+Ky" alt="Nhật Ký">
+                        <div class="post-label">Nhật Ký</div>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-date">20.12.2025</span>
+                            <span class="post-category">Suy Nghĩ</span>
+                        </div>
+                        <h2 class="post-title">Nhật Ký Người Canh Giấy</h2>
+                        <p class="post-excerpt">
+                            Những suy nghĩ về việc sáng tạo thế giới dark fantasy - giữa nghiên cứu văn hóa, tưởng tượng và nỗi ám ảnh với thẩm mỹ occult...
+                        </p>
+                        <div class="post-tags">
+                            <span class="tag">nhật ký</span>
+                            <span class="tag">sáng tạo</span>
+                            <span class="tag">suy nghĩ</span>
+                        </div>
+                        <a href="#" class="post-link">
+                            <span>Đọc Tiếp</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+                
+                <!-- Blog Post 6 -->
+                <article class="blog-post">
+                    <div class="post-image">
+                        <div class="image-overlay"></div>
+                        <img src="https://placehold.co/600x400/1a0000/8b0000?text=An+Phong" alt="Ấn Phong">
+                        <div class="post-label">Lore</div>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-date">10.12.2025</span>
+                            <span class="post-category">Ma Pháp</span>
+                        </div>
+                        <h2 class="post-title">Hệ Thống Ấn Phong</h2>
+                        <p class="post-excerpt">
+                            Trong thế giới của tôi, mỗi ấn phong mang một nguồn năng lượng riêng - từ ấn hộ mệnh đến ấn phong ấn, ấn triệu hồn...
+                        </p>
+                        <div class="post-tags">
+                            <span class="tag">ấn phong</span>
+                            <span class="tag">ma pháp</span>
+                            <span class="tag">hệ thống</span>
+                        </div>
+                        <a href="#" class="post-link">
+                            <span>Đọc Tiếp</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="logo-icon">
+                        <svg viewBox="0 0 100 100" class="paper-cut-icon">
+                            <path d="M50 10 L60 30 L80 30 L65 45 L70 65 L50 50 L30 65 L35 45 L20 30 L40 30 Z" fill="currentColor"/>
+                            <circle cx="50" cy="50" r="35" fill="none" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <span class="footer-title">紙魂館</span>
+                </div>
+                
+                <nav class="footer-nav">
+                    <a href="index.html">Trang Chủ</a>
+                    <a href="blog.html">Blog</a>
+                    <a href="characters.html">Nhân Vật</a>
+                    <a href="projects.html">Dự Án</a>
+                    <a href="about.html">Về Tôi</a>
+                </nav>
+                
+                <div class="footer-seal">
+                    <div class="seal-stamp">印</div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 紙魂館 • Tiệm Giấy Huyền Bí • Nơi Lưu Giữ Hồn Phách</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

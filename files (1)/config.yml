@@ -1,0 +1,142 @@
+# Decap CMS Configuration
+# 紙魂館 • Tiệm Giấy Huyền Bí
+
+# Backend Configuration
+backend:
+  name: git-gateway
+  branch: main # Branch to update (master or main)
+  
+# Alternative: Direct GitHub backend (uncomment if not using git-gateway)
+# backend:
+#   name: github
+#   repo: your-username/your-repo-name # Change to your GitHub repo
+#   branch: main
+
+# Media files configuration
+media_folder: "assets/images/uploads" # Where to store uploaded images
+public_folder: "/assets/images/uploads" # Public URL path
+
+# Locale
+locale: 'vi'
+
+# Logo (optional)
+# logo_url: /assets/logo.png
+
+# Publishing mode
+publish_mode: editorial_workflow # Enable draft/review workflow
+
+# Collections Configuration
+collections:
+  # ==================
+  # BLOG POSTS
+  # ==================
+  - name: "blog"
+    label: "Blog Posts"
+    label_singular: "Bài Viết"
+    folder: "_posts"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    editor:
+      preview: true
+    fields:
+      - {label: "Tiêu Đề", name: "title", widget: "string", required: true}
+      - {label: "Ngày Đăng", name: "date", widget: "datetime", format: "YYYY-MM-DD HH:mm:ss", required: true}
+      - {label: "Ảnh Đại Diện", name: "image", widget: "image", required: true}
+      - {label: "Danh Mục", name: "category", widget: "select", options: ["Truyện Ngắn", "Worldbuilding", "Nghiên Cứu", "Nhật Ký", "Lore", "Huyền Bí"], required: true}
+      - {label: "Tags", name: "tags", widget: "list", required: false, hint: "Nhập các tag và nhấn Enter"}
+      - {label: "Mô Tả Ngắn", name: "excerpt", widget: "text", required: true, hint: "Đoạn mô tả ngắn hiển thị trong preview"}
+      - {label: "Nội Dung", name: "body", widget: "markdown", required: true}
+      - {label: "Published", name: "published", widget: "boolean", default: true, required: false}
+      
+  # ==================
+  # CHARACTERS
+  # ==================
+  - name: "characters"
+    label: "Nhân Vật"
+    label_singular: "Nhân Vật"
+    folder: "_characters"
+    create: true
+    slug: "{{slug}}"
+    editor:
+      preview: true
+    fields:
+      - {label: "Tên Tiếng Việt", name: "name_vietnamese", widget: "string", required: true}
+      - {label: "Tên Tiếng Trung", name: "name_chinese", widget: "string", required: true}
+      - {label: "Danh Hiệu", name: "title", widget: "string", required: true}
+      - {label: "Ảnh Chân Dung", name: "image", widget: "image", required: true}
+      - {label: "Chữ Ấn Phong", name: "seal_character", widget: "string", required: true, hint: "Một chữ Hán cho ấn phong (ví dụ: 紅, 月, 雲)"}
+      - {label: "Vai Trò", name: "role", widget: "string", required: true, hint: "Ví dụ: Chủ Tiệm, Pháp Sư, Linh Thể"}
+      - {label: "Thuộc Tính", name: "attributes", widget: "string", required: true, hint: "Ví dụ: Âm • Hỏa, Dương • Nguyệt"}
+      - label: "Tính Cách (Traits)"
+        name: "traits"
+        widget: "list"
+        required: true
+        min: 1
+        max: 5
+        hint: "Thêm 3-5 từ mô tả tính cách"
+      - {label: "Tính Cách Chi Tiết", name: "personality", widget: "text", required: true}
+      - {label: "Tiểu Sử", name: "biography", widget: "text", required: true}
+      - label: "Năng Lực"
+        name: "abilities"
+        widget: "list"
+        required: true
+        fields:
+          - {label: "Tên Năng Lực", name: "name", widget: "string"}
+          - {label: "Mô Tả", name: "description", widget: "text"}
+      - {label: "Thứ Tự Hiển Thị", name: "order", widget: "number", default: 0, value_type: "int", hint: "Số càng nhỏ hiển thị càng trước"}
+      - {label: "Published", name: "published", widget: "boolean", default: true}
+      
+  # ==================
+  # PROJECTS
+  # ==================
+  - name: "projects"
+    label: "Dự Án"
+    label_singular: "Dự Án"
+    folder: "_projects"
+    create: true
+    slug: "{{slug}}"
+    editor:
+      preview: true
+    fields:
+      - {label: "Tên Dự Án (Tiếng Việt)", name: "title_vietnamese", widget: "string", required: true}
+      - {label: "Tên Dự Án (Tiếng Trung)", name: "title_chinese", widget: "string", required: true}
+      - {label: "Tagline", name: "tagline", widget: "string", required: true}
+      - {label: "Ảnh Banner", name: "banner_image", widget: "image", required: true}
+      - {label: "Loại Dự Án", name: "type", widget: "select", options: ["Main Project", "Sub Project"], default: "Sub Project"}
+      - {label: "Tags", name: "tags", widget: "list", required: false}
+      - {label: "Tổng Quan", name: "overview", widget: "text", required: true}
+      - {label: "Nội Dung Chi Tiết", name: "body", widget: "markdown", required: true}
+      - {label: "Thứ Tự Hiển Thị", name: "order", widget: "number", default: 0, value_type: "int"}
+      - {label: "Published", name: "published", widget: "boolean", default: true}
+      
+  # ==================
+  # SITE SETTINGS
+  # ==================
+  - name: "settings"
+    label: "Cài Đặt Website"
+    files:
+      - label: "Thông Tin Chung"
+        name: "general"
+        file: "_data/settings.yml"
+        fields:
+          - {label: "Tên Website", name: "site_title", widget: "string", default: "紙魂館"}
+          - {label: "Tagline", name: "site_tagline", widget: "string", default: "Tiệm Giấy Huyền Bí"}
+          - {label: "Mô Tả", name: "site_description", widget: "text"}
+          - {label: "URL", name: "site_url", widget: "string", required: false}
+          - {label: "Email Liên Hệ", name: "contact_email", widget: "string", required: false}
+          
+      - label: "Trang About"
+        name: "about"
+        file: "_data/about.yml"
+        fields:
+          - {label: "Tên Tác Giả", name: "author_name", widget: "string"}
+          - {label: "Ảnh Profile", name: "author_image", widget: "image"}
+          - {label: "Chức Danh", name: "author_title", widget: "string"}
+          - {label: "Quote", name: "author_quote", widget: "text"}
+          - {label: "Giới Thiệu", name: "bio", widget: "markdown"}
+          - label: "Mạng Xã Hội"
+            name: "social_links"
+            widget: "list"
+            fields:
+              - {label: "Nền Tảng", name: "platform", widget: "select", options: ["Instagram", "Twitter", "GitHub", "Email", "Other"]}
+              - {label: "URL", name: "url", widget: "string"}
